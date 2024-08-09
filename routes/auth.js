@@ -1,5 +1,8 @@
 import { Router } from 'express'
 import * as authCtrl from '../controllers/auth.js'
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const router = Router()
 
